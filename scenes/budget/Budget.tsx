@@ -1,7 +1,7 @@
 import { View, StyleSheet } from 'react-native';
 import useColorScheme from '@/hooks/useColorScheme';
 import { colors } from '@/theme';
-import BudgetEvent from '@/components/budget/budgetEvent';
+import BudgetEvent from '@/components/budget/BudgetEvent';
 import { useBudgetSlice } from '@/slices';
 import BudgetMonthly from '@/components/budget/monthlyBudget';
 

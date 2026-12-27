@@ -95,7 +95,7 @@ const expenseCategory: Category[] = [
   {
     id: 13,
     name: 'Dating',
-    icon: <Feather name="heart" size={24} color={colors.Negative} />,
+    icon: <MaterialIcons name="favorite" size={24} color={colors.Negative} />,
   },
   {
     id: 14,

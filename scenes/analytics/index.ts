@@ -1,2 +1,1 @@
-export { default } from './analytic';
-
+export { default } from './Analytic';

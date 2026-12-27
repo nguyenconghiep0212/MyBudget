@@ -1,11 +1,11 @@
 import { Text, View, StyleSheet, StyleProp, ViewStyle, ScrollView } from 'react-native';
-import React, { useEffect } from 'react';
+import React from 'react';
 import AddExpenseModal from './addExpense';
 import { Button } from 'react-native-paper';
 import { colors } from '@/theme';
 import { FontAwesome6 } from '@expo/vector-icons';
-import BudgetEventTree from './budgetEvent_Tree';
-import BudgetEventFlat from './budgetEvent_Flat';
+import BudgetEventTree from './BudgetEvent_Tree';
+import BudgetEventFlat from './BudgetEvent_Flat';
 import { BudgetEvent as BudgetEventType } from '@/types/budget';
 const styles = StyleSheet.create({
   body: {
