@@ -32,4 +32,6 @@ export const cateroryColors = {
   sandyBrown: '#FFAD69',
   burntSenna: '#CE7359',
   cordovan: '#9C3848',
+  cottonCandy: '#ff8fab',
+  fern: '#588157',
 };
