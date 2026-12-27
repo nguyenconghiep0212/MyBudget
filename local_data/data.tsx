@@ -92,6 +92,16 @@ const expenseCategory: Category[] = [
     name: 'Hobby',
     icon: <Feather name="slack" size={24} color={colors.Negative} />,
   },
+  {
+    id: 13,
+    name: 'Dating',
+    icon: <Feather name="heart" size={24} color={colors.Negative} />,
+  },
+  {
+    id: 14,
+    name: 'Trade',
+    icon: <MaterialIcons name="candlestick-chart" size={24} color={colors.Negative} />,
+  },
 ];
 async function GetExpenseFromFile() {
   const res = await GetExpense();
